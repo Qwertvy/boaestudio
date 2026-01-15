@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BOA studios</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="stylesheet" href="https://unpkg.com/@flaticon/flaticon-uicons/css/all/all.css">
+        <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    </head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="BOAISOLOGOTIPO.png" alt="Logo BOA Academy">
+        </div>
+        <nav>
+            <a href="index.html"><i class="fi fi-rr-home"></i>Inicio</a>
+            <a href="teoria.html"><i class="fi fi-rr-document"></i>Teoría</a>
+            <a href="recursos.html"><i class="fi fi-rr-globe"></i>Recursos</a>
+            <a href="QUIZ.html"><i class="fi fi-rr-apps"></i>Quiz</a>
+            <a href="contacto.html"><i class="fi fi-rr-user"></i>Desarrolladores</a>
+        </nav>
+    </header>
+    <section class="hero-teoria">
+        <h1>Teoría: Fundamentos de HTML</h1>
+        <p>Aprende los conceptos básicos antes de realizar el quiz.</p>
+    </section>
+    <section class="bloque-lu">
+        <h2>¿Qué es HTML?</h2>
+        <p>
+        HTML es el lenguaje que se usa para crear la estructura de una página web.
+        Nos permite agregar títulos, textos, imágenes y enlaces.
+    </p>
+    </section>
+    <section class="bloque-lu">
+        <h2>¿Qué es una etiqueta?</h2>
+        <p>
+        Una etiqueta HTML es una palabra entre signos &lt; &gt;
+        que le indica al navegador qué tipo de contenido mostrar.
+        </p>
+    </section>
+    <section class="bloque-lu">
+        <h2>Títulos en HTML</h2>
+        <p>
+        Los títulos se crean usando etiquetas desde
+        <code>&lt;h1&gt;</code> hasta <code>&lt;h6&gt;</code>.
+        </p>
+    </section>
+    <section class="cta-teoria">
+        <h2>¿Listo para practicar?</h2>
+        <a href="QUIZ.html" class="btn">Ir al Quiz</a>
+    </section>
+    <section class="hero-teoria">
+        <h1>Teoría: Etiquetas &lt;head&gt; y &lt;body&gt;</h1>
+        <p>Conoce las partes más importantes de una página web.</p>
+    </section>
+    <section class="bloque-lo">
+        <h2>¿Qué es la etiqueta &lt;head&gt;?</h2>
+        <p>
+        La etiqueta <code>&lt;head&gt;</code> contiene información sobre la página web.
+        Esta información no se muestra directamente al usuario.
+        </p>
+    </section>
+    <section class="bloque-lo">
+        <h2>Etiquetas importantes del &lt;head&gt;</h2>
+        <ul>
+            <li><code>&lt;title&gt;</code> → Título que aparece en la pestaña del navegador</li>
+            <li><code>&lt;meta&gt;</code> → Información adicional de la página</li>
+            <li><code>&lt;link&gt;</code> → Conecta archivos CSS</li>
+            <li><code>&lt;style&gt;</code> → Estilos dentro del HTML</li>
+        </ul>
+    </section>
+    <section class="bloque-lo">
+        <h2>¿Qué es la etiqueta &lt;body&gt;?</h2>
+        <p>
+        La etiqueta <code>&lt;body&gt;</code> contiene todo el contenido visible
+        de la página web.
+        </p>
+    </section>
+    <section class="bloque-lo">
+        <h2>Etiquetas importantes del &lt;body&gt;</h2>
+        <ul>
+            <li><code>&lt;h1&gt; a &lt;h6&gt;</code> → Títulos</li>
+            <li><code>&lt;p&gt;</code> → Párrafos</li>
+            <li><code>&lt;img&gt;</code> → Imágenes</li>
+            <li><code>&lt;a&gt;</code> → Enlaces</li>
+            <li><code>&lt;button&gt;</code> → Botones</li>
+            <li><code>&lt;div&gt;</code> → Contenedores</li>
+        </ul>
+    </section>
+    <section class="bloque ejemplo">
+        <h2>Ejemplo de estructura HTML</h2>
+        <button onclick="mostrarEjemplo()">Ver ejemplo</button>
+
+        <pre id="ejemplo-html" style="display:none;">
+    &lt;html&gt;
+        &lt;head&gt;
+    &lt;title&gt;Mi página&lt;/title&gt;
+        &lt;/head&gt;
+    &lt;body&gt;
+        &lt;h1&gt;Hola mundo&lt;/h1&gt;
+    &lt;/body&gt;
+        &lt;/html&gt;
+    </pre>
+    </section>
+
+    <section class="cta-teoria">
+        <h2>¿Listo para practicar?</h2>
+        <a href="QUIZ.html" class="btn">Ir al Quiz</a>
+    </section>
+
+
+
+
+
+    <script>
+    function mostrarTitulo() {
+        document.getElementById("resultado").style.display = "block";
+    }
+    
+    function mostrarEjemplo() {
+        document.getElementById("ejemplo-html").style.display = "block";
+    }
+
+    </script>
+
+
+
+
+
+        <footer>
+            <p style="color:white; text-align:center; padding-top:40px; font-family:Alan Sans;">© 2025 BOA Studios — Todos los derechos reservados</p>
+        </footer>
+    </body>
+</html>
